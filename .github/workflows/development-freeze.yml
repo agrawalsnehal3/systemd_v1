@@ -26,7 +26,7 @@ jobs:
     steps:
       - id: artifact
         name: Download Pull Request Metadata artifact
-        uses: redhat-plumbers-in-action/download-artifact@03d5b806a9dca9928eb5628833fe81a0558f23bb
+        uses: redhat-plumbers-in-action/download-artifact@6e0f48ec746655075cf281545806878dd938ecb2
         with:
           name: Pull Request Metadata
 
